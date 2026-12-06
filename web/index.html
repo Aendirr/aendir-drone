@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="hud.css">
+</head>
+<body>
+    <div id="hud" class="hud hidden">
+        <div class="frame"><span></span><span></span><span></span><span></span></div>
+        <div class="crosshair"><span></span><span></span></div>
+
+        <div class="corner top-left">
+            <div class="title"><span id="rec-dot" class="dot"></span><span id="title"></span></div>
+            <div id="rec-text" class="rec">LIVE</div>
+            <div id="clock" class="muted"></div>
+        </div>
+
+        <div class="corner top-right">
+            <div class="row"><span id="label-battery" class="muted"></span><span id="battery-value"></span></div>
+            <div class="bar"><div id="battery-bar"></div></div>
+            <div class="row"><span id="label-signal" class="muted"></span><span id="signal-bars" class="signal"><i></i><i></i><i></i><i></i></span></div>
+        </div>
+
+        <div class="corner bottom-left">
+            <div class="row"><span id="label-altitude" class="muted"></span><span id="altitude"></span></div>
+            <div class="row"><span id="label-distance" class="muted"></span><span id="distance"></span></div>
+            <div class="row"><span id="label-speed" class="muted"></span><span id="speed"></span></div>
+        </div>
+
+        <div class="corner bottom-right">
+            <div class="row"><span id="label-mode" class="muted"></span><span id="mode"></span></div>
+            <div class="row"><span id="label-zoom" class="muted"></span><span id="zoom"></span></div>
+            <div class="row"><span id="label-heading" class="muted"></span><span id="heading"></span></div>
+        </div>
+
+        <div id="warning" class="warning hidden"></div>
+        <div id="noise" class="noise"></div>
+    </div>
+
+    <script src="hud.js"></script>
+</body>
+</html>
