@@ -2,6 +2,8 @@
 
 A controllable camera drone for FiveM with night vision, thermal vision, a live HUD and Rockstar Editor recording. Works with QBox, QBCore and ESX, and supports ox_inventory, qb-inventory and qs-inventory.
 
+[Türkçe](README.tr.md)
+
 ## Features
 
 - Deploy the drone from an item. It takes off in front of you, and the pilot plays a tablet animation
